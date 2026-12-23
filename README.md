@@ -1,3 +1,24 @@
+> [!IMPORTANT]
+> **This project is no longer being developed and will be archived in the coming weeks.**
+>
+> Please move to **[VIDAA Smart TV](https://github.com/stevene1919/vidaa)** by [@stevene1919](https://github.com/stevene1919). It is actively maintained, has more features, and is available in the default HACS store.
+>
+> Existing installations will not be removed, but they will get no more updates or support.
+
+## Moving to VIDAA Smart TV
+
+1. In **Settings → Devices & Services**, note your entity names, then delete the **Vidaa TV** integration.
+2. In HACS, remove **Vidaa TV** and restart Home Assistant.
+3. In HACS, search for **VIDAA Smart TV**, download it and restart Home Assistant again.
+4. Go to **Settings → Devices & Services → Add Integration**, choose **VIDAA Smart TV** and enter the PIN shown on your TV.
+5. Update any automations, scripts and dashboards. Entity names may change, and actions that start with `vidaa_tv.` need replacing.
+
+You may also be asked for the TV's client certificate. See the [setup guide](https://github.com/stevene1919/vidaa/blob/main/docs/quick_start_beginners.md).
+
+For help with the new integration, please use [its issue tracker](https://github.com/stevene1919/vidaa/issues).
+
+Thank you to everyone who used, tested and contributed to this project.
+
 # Vidaa TV Integration for Home Assistant
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
